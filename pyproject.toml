@@ -1,0 +1,4 @@
+[project]
+name = "tenuk"
+version = "0.1.0"
+description = "Entry dedupe checks for archives (python, single file, no dependencies)"
